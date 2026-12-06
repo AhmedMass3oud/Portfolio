@@ -12,7 +12,7 @@ export const SECTIONS = [
     subtitle: '',
     description: "Having worked extensively on governmental projects in Saudi Arabia, I specialize in creating seamless, user-centric experiences that align with the region's unique needs and regulations. My expertise lies in compliance, accessibility, and efficiency for enterprise platforms.",
     items: [
-      { company: 'Jahez Group', role: 'Product Designer (Consultant)', period: 'Oct 2026 — Current', logo: '/jahez.svg' },
+      { company: 'Jahez Group', role: 'Senior Product Designer', period: 'Oct 2026 — Current', logo: '/jahez.svg' },
       { company: 'Tawuniya', role: 'Senior Product Designer', period: 'Sep 2025 \u2014 Sep 2026', logo: '/tawuniya.svg' },
       { company: 'Tremoloo', role: 'Product Designer', period: 'Apr 2023 \u2014 Aug 2025', logo: '/tremoloo.svg' },
       { company: 'Anspire', role: 'Product Designer', period: 'Feb 2022 \u2014 Mar 2023', logo: '/anspire.svg' },
