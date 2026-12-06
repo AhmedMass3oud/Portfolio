@@ -536,7 +536,7 @@ const AboutRow: React.FC<{ item: NonNullable<SectionData['items']>[0]; index: nu
     >
       <div className="flex-1 flex flex-col gap-2">
         {item.logo
-          ? <img src={item.logo} alt={item.company} className={`${item.logo.includes('tremoloo') ? 'h-6 md:h-9' : 'h-8 md:h-12'} w-auto object-contain object-left`} draggable={false} />
+          ? <img src={item.logo} alt={item.company} className={`${item.logo.includes('tremoloo') || item.logo.includes('jahez') ? 'h-6 md:h-9' : 'h-8 md:h-12'} w-auto object-contain object-left`} draggable={false} />
           : <p className="text-3xl md:text-4xl font-bold text-gray-900 leading-tight">{item.company}</p>
         }
         <p className="text-gray-500 font-sans text-sm tracking-[0.05em]">{item.role}</p>
